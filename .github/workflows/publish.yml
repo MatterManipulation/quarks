@@ -1,0 +1,49 @@
+# Publishes Matter's official marketplace after a merge to main, or by hand:
+# checks every pin in marketplace.json against its repository, uploads each
+# pinned commit's archive once, checks each is reachable as anyone gets it,
+# and only then writes the signed listing Matter reads (README.md, Publishing).
+#
+# Off until the repository variable MARKETPLACE_PUBLISH is "on". It needs, in
+# the `marketplace` environment, restricted to main in the repository settings:
+#   MARKETPLACE_SIGNING_KEY   secret: marketplace-1's private key, in PEM
+#   R2_ACCOUNT_ID             secret: the Cloudflare account of the bucket
+#   R2_ACCESS_KEY_ID          secret: an R2 token that may write matter-marketplace alone
+#   R2_SECRET_ACCESS_KEY      secret: that token's secret
+name: Publish
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# One publish at a time, each to its end: two never race over an archive.
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    # Only main's list is ever published, however it was started.
+    if: github.ref == 'refs/heads/main' && vars.MARKETPLACE_PUBLISH == 'on'
+    runs-on: ubuntu-24.04
+    environment: marketplace
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24.21.0
+      - name: Test the publish
+        run: npm test
+      - name: Publish
+        run: node scripts/publish-marketplace.ts
+        env:
+          MARKETPLACE_SIGNING_KEY: ${{ secrets.MARKETPLACE_SIGNING_KEY }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}

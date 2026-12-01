@@ -1,0 +1,14 @@
+{
+  "name": "matter-quarks",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.21.0"
+  },
+  "scripts": {
+    "test": "node --test scripts/listing.test.ts scripts/publish.test.ts scripts/site.test.ts scripts/storage.test.ts scripts/tree.test.ts",
+    "pin": "node scripts/pin.ts",
+    "publish-marketplace": "node scripts/publish-marketplace.ts",
+    "check-pins": "node scripts/check-pins.ts"
+  }
+}

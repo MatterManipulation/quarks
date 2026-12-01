@@ -1,0 +1,67 @@
+{
+  "name": "Matter",
+  "description": "Matter's own quarks.",
+  "version": 1,
+  "quarks": [
+    {
+      "url": "https://github.com/MatterManipulation/quark-slides.git",
+      "commit": "5fc1eb29202df4cfe768a3a5367d2a134f0e3b14",
+      "tree": "458c47b1a81a98f86a32f9acb168bcef77458aff",
+      "kit": "2026.11.30.14"
+    },
+    {
+      "url": "https://github.com/MatterManipulation/quark-draw.git",
+      "commit": "0db3626426adb5d02b935f03ff79824030bac04c",
+      "tree": "527e9fc856d2e843a6608fca87471fe5fedff12c",
+      "kit": "2026.11.30.14"
+    },
+    {
+      "url": "https://github.com/MatterManipulation/quark-pdf.git",
+      "commit": "a6b411b0284eb828fe51a3b6c0f24e70c7471e65",
+      "tree": "3daf5c4ef17b46e1a1ba1cf32c19f155805012f8",
+      "kit": "2026.11.30.14"
+    },
+    {
+      "url": "https://github.com/MatterManipulation/quark-code.git",
+      "commit": "810fa9ef6f1ad65b66176580d0a6b6a03ec9a9cc",
+      "tree": "c2ae4509b988b69558b2879ae44df586c4454856",
+      "kit": "2026.11.30.14"
+    },
+    {
+      "url": "https://github.com/MatterManipulation/quark-terminal.git",
+      "commit": "aac93e683029304dfa9d51f03cc380ba18bac996",
+      "tree": "848f175128b17dabe534430545fd19efaaf185b0",
+      "kit": "2026.11.30.14"
+    },
+    {
+      "url": "https://github.com/MatterManipulation/quark-browser.git",
+      "commit": "9239e596a7bbd07e194f24af23adc1eb185c401e",
+      "tree": "cc1d2e600271805ca3fbb4cef9679f6f1806a071",
+      "kit": "2026.11.30.14"
+    },
+    {
+      "url": "https://github.com/MatterManipulation/quark-projects.git",
+      "commit": "bc9357d34ee6683630712fbb0eb3dd5fc6870895",
+      "tree": "3f80bb5a758de4390f3e08f9118d20d8904d5b46",
+      "kit": "2026.11.30.14"
+    },
+    {
+      "url": "https://github.com/MatterManipulation/quark-jira.git",
+      "commit": "109449ac420035b9a74c3564775116bdaca7ce5f",
+      "tree": "39cf967a55baf7d8ce80878ca2eb433d751abc6a",
+      "kit": "2026.11.30.14"
+    },
+    {
+      "url": "https://github.com/MatterManipulation/quark-devices.git",
+      "commit": "13a3c4ca27c77fafdb9132bcb92fbd2fb4dcc5fe",
+      "tree": "a879403d7cab73c1e17f2dbd2869bc6b852bebbb",
+      "kit": "2026.11.30.14"
+    },
+    {
+      "url": "https://github.com/MatterManipulation/quark-deep-time.git",
+      "commit": "814004dc1eb897f0290132e54c31a8f304d72c42",
+      "tree": "fabc422f06e0e9a9b3d22e4d338795a0e1169948",
+      "kit": "2026.11.30.14"
+    }
+  ]
+}
