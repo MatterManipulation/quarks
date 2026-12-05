@@ -23,9 +23,9 @@
     },
     {
       "url": "https://github.com/MatterManipulation/quark-code.git",
-      "commit": "a2c4a8687838079d148e4d56fb3372c80c29ca8c",
-      "tree": "1e13b384f415c2dc73237536c7e1e11e79674f9e",
-      "kit": "2026.11.30.14"
+      "commit": "3786c31c92ad1be105d94994f97d583d3cf5c1ce",
+      "tree": "fcde7ad1cac2a645ee38c6ac8cc8d2dd92c877e5",
+      "kit": "2026.12.04.15"
     },
     {
       "url": "https://github.com/MatterManipulation/quark-terminal.git",
