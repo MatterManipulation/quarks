@@ -16,6 +16,12 @@
       "kit": "2026.11.30.14"
     },
     {
+      "url": "https://github.com/MatterManipulation/quark-screens.git",
+      "commit": "958edd3802c32b6634bb5597f3965677004f7908",
+      "tree": "1ebcfbe02549d01239fa4a76fa78d64988438003",
+      "kit": "2026.11.30.14"
+    },
+    {
       "url": "https://github.com/MatterManipulation/quark-pdf.git",
       "commit": "a6b411b0284eb828fe51a3b6c0f24e70c7471e65",
       "tree": "3daf5c4ef17b46e1a1ba1cf32c19f155805012f8",
