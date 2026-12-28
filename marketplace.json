@@ -65,8 +65,14 @@
     },
     {
       "url": "https://github.com/MatterManipulation/quark-deep-time.git",
-      "commit": "814004dc1eb897f0290132e54c31a8f304d72c42",
-      "tree": "fabc422f06e0e9a9b3d22e4d338795a0e1169948",
+      "commit": "3c7366bad21508572d86a493622f01d8e1caa9f7",
+      "tree": "b48d5a1c77ec39c06dccda2c0cdf5ab76d47c92c",
+      "kit": "2026.11.30.14"
+    },
+    {
+      "url": "https://github.com/MatterManipulation/quark-elsewhere.git",
+      "commit": "6d228ec0cb3108e32e6c6ca96e483857037a86e8",
+      "tree": "4c2650b7a3e4ead8de0bd73f08d2decc0471432b",
       "kit": "2026.11.30.14"
     }
   ]

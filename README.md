@@ -11,7 +11,8 @@ Matter's own marketplace. It holds no quark: `marketplace.json` pins Matter's qu
 - [quark-projects](https://github.com/MatterManipulation/quark-projects.git): Projects. Keep work in a project with its folder, instructions, main agent and chats.
 - [quark-jira](https://github.com/MatterManipulation/quark-jira.git): Jira. Your Jira issues as an inbox: what needs you first, what you work on next, and each issue to read, answer and move on.
 - [quark-devices](https://github.com/MatterManipulation/quark-devices.git): Devices. Android phones, Android emulators and iOS simulators that you and your agents use together.
-- [quark-deep-time](https://github.com/MatterManipulation/quark-deep-time.git): Deep time. Two animated backgrounds, of the Milky Way and Andromeda, and three themes.
+- [quark-deep-time](https://github.com/MatterManipulation/quark-deep-time.git): Deep time. Nine animated backgrounds where ages pass in a day, and three themes.
+- [quark-elsewhere](https://github.com/MatterManipulation/quark-elsewhere.git): Elsewhere. Seven animated backgrounds, each a place to look out from through the day.
 
 ## Pins
 
