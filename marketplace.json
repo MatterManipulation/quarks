@@ -5,8 +5,8 @@
   "quarks": [
     {
       "url": "https://github.com/MatterManipulation/quark-slides.git",
-      "commit": "5fc1eb29202df4cfe768a3a5367d2a134f0e3b14",
-      "tree": "458c47b1a81a98f86a32f9acb168bcef77458aff",
+      "commit": "ead93d1086c7bc171d4278b1d66d5948f5fa5fba",
+      "tree": "b9266d0281ff56cedb47e465e2e2f4e60550d4c4",
       "kit": "2026.11.30.14"
     },
     {
