@@ -5,63 +5,63 @@
   "quarks": [
     {
       "url": "https://github.com/MatterManipulation/quark-slides.git",
-      "commit": "c2905eb93b5b583ed964236df1ffeacd345ed4f9",
-      "tree": "f2c8d01f3551a2f62286aa932e043089ca85cc27",
-      "kit": "2026.11.30.14"
+      "commit": "0c532556d8af07b0e5845c8c27be024f6b75135d",
+      "tree": "cb04eca43c3c23467b05840e0be7d2ac70fc6d7d",
+      "kit": "2026.12.30.03"
     },
     {
       "url": "https://github.com/MatterManipulation/quark-draw.git",
-      "commit": "3d67bb71ccd0e970917285e6ca7aab578b0d7b88",
-      "tree": "98fc3720274d454c33b99225ad79efe7b15dffa0",
-      "kit": "2026.11.30.14"
+      "commit": "7c20967b23bdf917aad53e2697d6e1f4b73165c5",
+      "tree": "aebdcb86eedd3a8768a899ec2b2b68f68f1f3c34",
+      "kit": "2026.12.30.03"
     },
     {
       "url": "https://github.com/MatterManipulation/quark-screens.git",
-      "commit": "f15435531e08ac284e84ae97449fb3db59dcb5cb",
-      "tree": "9adb9a17d9427803eb466a493c950efa461a0b57",
-      "kit": "2026.12.06.08"
+      "commit": "53cf9c3d80d8df0de3c5bfe2216068dd8ec58906",
+      "tree": "da28620d1c8e2986833029cd7e8696a0e8286025",
+      "kit": "2026.12.30.03"
     },
     {
       "url": "https://github.com/MatterManipulation/quark-pdf.git",
-      "commit": "2e8f8809a047fe568655677cb9544dd7bb33ef3c",
-      "tree": "c199ce87d95ab9597870be6bba50e005337ff3c3",
-      "kit": "2026.11.30.14"
+      "commit": "2ef47ebf45d2f450c9fd3af87174d0ae28306413",
+      "tree": "e4877f6341d8c40cdbb8bdbbd2f733a1789ef84e",
+      "kit": "2026.12.30.03"
     },
     {
       "url": "https://github.com/MatterManipulation/quark-code.git",
-      "commit": "893704b5f9728bf3983abdef8c86a9f1f4d512a1",
-      "tree": "042e4681e0ae840d127ca27ff0c8b42e02bdb7f6",
-      "kit": "2026.12.22.01"
+      "commit": "146aef853f789ec2833464f6675aa916f4fa2451",
+      "tree": "5299c33f68573fc1961d5a2b73ecebb7dafddc85",
+      "kit": "2026.12.30.03"
     },
     {
       "url": "https://github.com/MatterManipulation/quark-terminal.git",
-      "commit": "58c4141ec4395bd45d952e34149fd3f334f8b1f7",
-      "tree": "7035e55e51e32b7ff7689569260fb71228997655",
-      "kit": "2026.11.30.14"
+      "commit": "05de26df3834b87ddfddbd822aecf588d6dcfc96",
+      "tree": "266a2478e4b5d0202d11fbedb2e2aab3213585a0",
+      "kit": "2026.12.30.03"
     },
     {
       "url": "https://github.com/MatterManipulation/quark-browser.git",
-      "commit": "cbac811d1c3350f90ac12bda4c2c89f3a7e2485d",
-      "tree": "f53a8796f0fb30ee8ffa5a06a5014fb2baba79f6",
-      "kit": "2026.11.30.14"
+      "commit": "05a55528586556f291a971ee58b5dcc53632200f",
+      "tree": "28b044a7ec0bb97a8c5cf3886a91199471652b9a",
+      "kit": "2026.12.30.03"
     },
     {
       "url": "https://github.com/MatterManipulation/quark-projects.git",
-      "commit": "fe66ef7a633de6b14d87d49f0af8cfcae81d02d6",
-      "tree": "40a7ef7d49aea5bef684c73779944fd9297cfa1c",
-      "kit": "2026.11.30.14"
+      "commit": "5055a563dc0b01c029083590182a53a81931cc47",
+      "tree": "7b923246383bdf12e42cce79a6eb9185135d6008",
+      "kit": "2026.12.30.03"
     },
     {
       "url": "https://github.com/MatterManipulation/quark-jira.git",
-      "commit": "fb2b14e13a0f226b9d72d02c183dc0f2bdb2fa52",
-      "tree": "b78c2284c07241f975335931cbe1c1929b5416e2",
-      "kit": "2026.11.30.14"
+      "commit": "986d9c6e7d4bb8871cbce3e4b51342ba7488daa6",
+      "tree": "fa198ecbf5ad451da81e631f2d546016a64cb10a",
+      "kit": "2026.12.30.03"
     },
     {
       "url": "https://github.com/MatterManipulation/quark-devices.git",
-      "commit": "b93c8e10e6fe3a16be116b390e351f132f3d5fa8",
-      "tree": "f60930fdb1bba0ba3f229fe199f6497911286ee4",
-      "kit": "2026.11.30.14"
+      "commit": "83a3be706435091c053fe89b2454acf91e527e1a",
+      "tree": "ffecabf7643663e0551f82a43556b7d76266d059",
+      "kit": "2026.12.30.03"
     },
     {
       "url": "https://github.com/MatterManipulation/quark-deep-time.git",
